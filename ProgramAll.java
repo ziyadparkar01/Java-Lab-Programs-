@@ -1,3 +1,4 @@
+
 public class ProgramAll
 {
     static Node head=null;
@@ -381,7 +382,7 @@ public class ProgramAll
 
         Node odd=head;
         Node even=head.next;
-        Node evenHead=even;
+        Node evenhead=even;
 
         while(even!=null && even.next!=null)
         {
@@ -392,7 +393,7 @@ public class ProgramAll
             even=even.next;
         }
 
-        odd.next=evenHead;
+        odd.next=evenhead;
     }
 
     // 19. Rotate list right by k positions
@@ -417,15 +418,15 @@ public class ProgramAll
         temp.next=head;
 
         int steps=n-k;
-        Node newTail=head;
+        Node newtail=head;
 
         for(int i=1;i<steps;i++)
         {
-            newTail=newTail.next;
+            newtail=newtail.next;
         }
 
-        head=newTail.next;
-        newTail.next=null;
+        head=newtail.next;
+        newtail.next=null;
     }
 
     // 20. Swap nodes in pairs
